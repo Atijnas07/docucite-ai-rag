@@ -1,6 +1,6 @@
 # 📑 DocuCite AI — Multi-Document RAG Assistant
 
-[![Live Demo](https://shields.io🚀_Live_Demo-Streamlit_Cloud-FF4B4B?style=for-the-badge)](https://streamlit.app)
+[![Live Demo](https://docucite-ai-rag-uhkt4bt3qxhkrvzrs7tgxw.streamlit.app/))](https://streamlit.app)
 
 [![Python](https://shields.io)](https://python.org)
 [![Streamlit](https://shields.io)](https://streamlit.io)
