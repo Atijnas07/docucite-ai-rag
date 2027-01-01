@@ -1,5 +1,7 @@
 # 📑 DocuCite AI — Multi-Document RAG Assistant
 
+[![Live Demo](https://shields.io🚀_Live_Demo-Streamlit_Cloud-FF4B4B?style=for-the-badge)](https://streamlit.app)
+
 [![Python](https://shields.io)](https://python.org)
 [![Streamlit](https://shields.io)](https://streamlit.io)
 [![LangChain](https://shields.io)](https://langchain.com)
@@ -7,6 +9,7 @@
 [![FAISS](https://shields.io)](https://github.com)
 
 **DocuCite AI** is an end-to-end Retrieval-Augmented Generation (RAG) web application built for verifiable, hallucination-free question answering across multiple PDF documents. Every factual claim is strictly grounded in retrieved document chunks and tagged with exact **`[Filename.pdf - Page X]`** inline citations.
+
 
 ---
 
